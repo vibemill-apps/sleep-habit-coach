@@ -76,7 +76,7 @@ export default function Home() {
     <div className="flex flex-col h-screen bg-gradient-to-b from-slate-900 to-slate-800 text-white">
       <Header onClear={clearChat} />
 
-      <div className="flex-1 overflow-y-auto px-2 py-6 space-y-4">
+      <div className="flex-1 overflow-y-auto px-1 py-6 space-y-4">
         {messages.map((msg, idx) => (
           <ChatBubble key={idx} message={msg} />
         ))}
