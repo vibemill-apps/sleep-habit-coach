@@ -21,3 +21,4 @@ export const SUGGESTED_PROMPTS = [
 
 export const BOT_AVATAR = "🌙";
 // works
+// adjust
